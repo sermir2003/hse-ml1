@@ -18,3 +18,7 @@ streamlit run app.py
 ```
 
 Сервис будет поднят локально на [localhost:8501](http://localhost:8501).
+
+## Streamlit развёртывание
+
+Адрес [sermir2003-hse-ml1-hw1.streamlit.app](https://sermir2003-hse-ml1-hw1.streamlit.app/)
